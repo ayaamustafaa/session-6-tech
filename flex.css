@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-color: tomato;
+    background-size: 100% 100%;
+    background-position: center center;
+    height: 100vh;
+    text-align: center;
+    background-image: url(img.jpg);
+    color: azure;
+}
+.header-content h1{
+    font-size: 70px;
+    font-weight: bold;
+    color: bisque;
+    text-transform: uppercase;
+}
+.header p{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header h4{
+    font-size: 25px;
+}
+.layer{
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar{
+    /* background-color: tomato; */
+}
+.navbar .logo a{
+    color: bisque;
+    /* width: 10%; */
+    text-decoration: none;
+    font-weight: 700;
+}
+.navbar .logo{
+    width: 10;
+}
+.navbar ul{
+    /* background-color: aqua; */
+    width: 30%;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: azure;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+.navbar ul li a:hover{
+    color: bisque;
+}
+.navlayer{
+    background-color: rgba(0, 0, 0, 0.7);
+    /* height: 100%;
+    width: 100%; */
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
